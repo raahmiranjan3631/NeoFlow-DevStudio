@@ -1,0 +1,17 @@
+file 'C:\Users\Lenovo\.gemini\antigravity-ide\brain\bd94a1cb-b5ce-475a-9e54-0cf08f49deac\main_dashboard_initial_1783956595521.png'
+duration 35
+file 'C:\Users\Lenovo\.gemini\antigravity-ide\brain\bd94a1cb-b5ce-475a-9e54-0cf08f49deac\dashboard_state_1783956908010.png'
+duration 35
+file 'C:\Users\Lenovo\.gemini\antigravity-ide\brain\bd94a1cb-b5ce-475a-9e54-0cf08f49deac\after_click_center_1783956621676.png'
+duration 35
+file 'C:\Users\Lenovo\.gemini\antigravity-ide\brain\bd94a1cb-b5ce-475a-9e54-0cf08f49deac\final_dashboard_state_1783957282725.png'
+duration 35
+file 'C:\Users\Lenovo\.gemini\antigravity-ide\brain\bd94a1cb-b5ce-475a-9e54-0cf08f49deac\initial_page_load_1783960337686.png'
+duration 35
+file 'C:\Users\Lenovo\.gemini\antigravity-ide\brain\bd94a1cb-b5ce-475a-9e54-0cf08f49deac\after_copilot_click_1783960385245.png'
+duration 35
+file 'C:\Users\Lenovo\.gemini\antigravity-ide\brain\bd94a1cb-b5ce-475a-9e54-0cf08f49deac\copilot_panel_open_1783960498299.png'
+duration 30
+file 'C:\Users\Lenovo\.gemini\antigravity-ide\brain\bd94a1cb-b5ce-475a-9e54-0cf08f49deac\final_state_1783958779302.png'
+duration 31
+file 'C:\Users\Lenovo\.gemini\antigravity-ide\brain\bd94a1cb-b5ce-475a-9e54-0cf08f49deac\final_state_1783958779302.png'
