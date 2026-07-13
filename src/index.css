@@ -1,0 +1,347 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* Warm Monochrome Palette */
+  --bg-canvas: #FBFBFA;
+  --bg-surface: #FFFFFF;
+  --bg-muted: #F4F4F3;
+  --border-divider: #EAEAEA;
+  --border-focus: #1A1A1A;
+
+  /* Off-Black / Charcoal Text */
+  --text-main: #1A1A1A;
+  --text-secondary: #6B6B67;
+  --text-muted: #9F9F9B;
+
+  /* Spot Pastels (Highly Desaturated wash colors) */
+  --pastel-red-bg: #FDEBEC;
+  --pastel-red-text: #9F2F2D;
+  --pastel-blue-bg: #E1F3FE;
+  --pastel-blue-text: #1F6C9F;
+  --pastel-green-bg: #EDF3EC;
+  --pastel-green-text: #346538;
+  --pastel-yellow-bg: #FBF3DB;
+  --pastel-yellow-text: #956400;
+  --pastel-purple-bg: #F3EEF9;
+  --pastel-purple-text: #6B21A8;
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, "Times New Roman", serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Emil Kowalski / Apple Spring Easing */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --transition-fast: transform 160ms var(--ease-out), opacity 160ms var(--ease-out), border-color 160ms var(--ease-out), background-color 160ms var(--ease-out);
+  --transition-medium: all 300ms var(--ease-out);
+}
+
+/* Base resets */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-main);
+  font-family: var(--font-sans);
+  overflow: hidden;
+  height: 100vh;
+  width: 100vw;
+  font-size: 14px;
+}
+
+/* Subtle page fade-in */
+#root {
+  opacity: 0;
+  animation: pageReveal 600ms var(--ease-out) forwards;
+}
+
+@keyframes pageReveal {
+  to { opacity: 1; }
+}
+
+/* Premium flat card panels */
+.minimal-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-divider);
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+  transition: var(--transition-fast);
+}
+
+.minimal-card:hover {
+  border-color: #D1D1D0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-canvas);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #E5E5E3;
+  border-radius: 2.5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-secondary);
+}
+
+/* Typography styles */
+h1, h2, h3, .serif-heading {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  color: var(--text-main);
+}
+
+/* Monospace inputs & tags */
+kbd {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  background-color: var(--bg-muted);
+  border: 1px solid var(--border-divider);
+  border-radius: 4px;
+  padding: 2px 6px;
+  color: var(--text-secondary);
+}
+
+/* Flat Off-Black Button (CTA) */
+.btn-primary {
+  background: var(--text-main);
+  color: var(--bg-canvas);
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid var(--text-main);
+  transition: var(--transition-fast);
+}
+
+.btn-primary:hover {
+  background: #333333;
+}
+
+.btn-primary:active {
+  transform: scale(0.97);
+}
+
+/* Flat Secondary Button */
+.btn-secondary {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-divider);
+  color: var(--text-main);
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: var(--transition-fast);
+}
+
+.btn-secondary:hover {
+  background: var(--bg-canvas);
+  border-color: #D1D1D0;
+}
+
+.btn-secondary:active {
+  transform: scale(0.97);
+}
+
+.btn-secondary.active {
+  background: var(--bg-muted);
+  border-color: var(--text-main);
+}
+
+/* Icon Button (Flat) */
+.btn-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-secondary);
+  border: 1px solid transparent;
+  transition: var(--transition-fast);
+}
+
+.btn-icon:hover {
+  background: var(--bg-muted);
+  color: var(--text-main);
+}
+
+.btn-icon:active {
+  transform: scale(0.95);
+}
+
+.btn-icon.active {
+  background: var(--bg-surface);
+  border-color: var(--border-divider);
+  color: var(--text-main);
+}
+
+/* Bento CSS Grid layout */
+.workspace-grid {
+  display: grid;
+  grid-template-columns: 240px 1fr 380px;
+  height: 100vh;
+  width: 100vw;
+  background-color: var(--bg-canvas);
+}
+
+/* Sidebar Styling */
+.sidebar {
+  border-right: 1px solid var(--border-divider);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--bg-surface);
+}
+
+/* main canvas container */
+.main-stage {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  background-color: var(--bg-canvas);
+  border-right: 1px solid var(--border-divider);
+}
+
+.canvas-header {
+  height: 56px;
+  border-bottom: 1px solid var(--border-divider);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  background: var(--bg-surface);
+}
+
+.canvas-body {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* right sidebar panels */
+.right-panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--bg-surface);
+}
+
+/* Interactive SVG Graph elements (crisp & high-contrast) */
+.node {
+  cursor: pointer;
+  transition: transform 250ms var(--ease-out);
+}
+
+.node circle {
+  stroke-width: 1.5px;
+  transition: transform 200ms var(--ease-out);
+}
+
+.node:hover circle {
+  transform: scale(1.1);
+}
+
+.link {
+  stroke: var(--border-divider);
+  stroke-width: 1px;
+  transition: var(--transition-fast);
+}
+
+.link.active {
+  stroke: var(--text-main);
+  stroke-width: 2px;
+}
+
+/* macOS Window Mock Header */
+.mac-chrome-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 16px;
+  background-color: var(--bg-surface);
+  border-bottom: 1px solid var(--border-divider);
+}
+
+.mac-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #E2E2E2;
+}
+
+/* Log Console window */
+.terminal-window {
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-divider);
+  border-radius: 6px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  padding: 12px;
+  overflow-y: auto;
+  color: var(--text-main);
+}
+
+/* Code Editor Window */
+.editor-panel {
+  background: var(--bg-muted);
+  border: 1px solid var(--border-divider);
+  border-radius: 6px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+
+/* Inputs & Form styling */
+input, textarea, select {
+  font-family: var(--font-sans);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-divider);
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 12px;
+  color: var(--text-main);
+  outline: none;
+  transition: var(--transition-fast);
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: var(--border-focus);
+}
+
+/* Scroll Fade Entry Animation */
+.stagger-in {
+  opacity: 0;
+  transform: translateY(8px);
+  animation: fadeSlideIn 400ms var(--ease-out) forwards;
+}
+
+@keyframes fadeSlideIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
